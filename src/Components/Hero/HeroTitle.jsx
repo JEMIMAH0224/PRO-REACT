@@ -3,7 +3,7 @@ import "./HeroTitle.css";
 export default function HeroTitle() {
   return (
     <div className="title">
-      <h1>Your AI Copîlot to Rank on Google & AI Search</h1>
+      <h1>Your AI Copilot to Rank on Google & AI Search</h1>
     </div>
   );
 }

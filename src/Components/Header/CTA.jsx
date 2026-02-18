@@ -1,9 +1,5 @@
-import './CTA.css'
+import "./CTA.css";
 
 export default function CTA() {
-  return (
-    <button className="cta-btn">
-      Get Started
-    </button>
-  )
+  return <button className="cta-btn">Get Started</button>;
 }
