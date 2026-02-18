@@ -1,0 +1,35 @@
+.btns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 20px;
+    
+}
+.arrow{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: rgb(56, 134, 252);
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+.btn{
+    color: white;
+    font-weight: bold;
+   
+}
+.cal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+
+}
+.btn2{
+    font-weight: bold;
+}
